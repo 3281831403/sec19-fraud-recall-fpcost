@@ -1,0 +1,8 @@
+[project]
+name = "sec19-fraud-recall-fpcost"
+version = "0.1.0"
+description = "Fraud scorer trading recall net of false positive cost against serialized bucket bytes"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
